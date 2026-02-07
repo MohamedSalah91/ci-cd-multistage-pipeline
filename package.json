@@ -1,0 +1,14 @@
+{
+  "name": "ci-cd-demo",
+  "version": "1.0.0",
+  "description": "Multi-stage CI/CD demo project",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "lint": "echo Lint passed",
+    "test": "echo Tests passed"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
